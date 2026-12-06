@@ -63,7 +63,7 @@ EXPECT_JSON = """
         "Check": "write-good.Cliches",
         "Description": "",
         "Link": "",
-        "Message": "Try to avoid using clichés like 'a chip off the old block'.",
+        "Message": "'a chip off the old block' is a cliche",
         "Severity": "warning",
         "Match": "a chip off the old block",
         "Line": 2
